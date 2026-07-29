@@ -1,0 +1,1 @@
+CREATE INDEX `grants_requester_requested_idx` ON `grants` (`requester_email`,`requested_at`);
